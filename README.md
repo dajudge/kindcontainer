@@ -164,6 +164,11 @@ analogous for the other two containers as well.
 KindContainer<?> container = new KindContainer<>(KindContainerVersion.VERSION_1_34_0);
 ```
 
+For K3s 1.36 and 1.37, prefer `K3sContainerVersion.VERSION_1_36_8` and
+`K3sContainerVersion.VERSION_1_37_4`, respectively. The older `VERSION_1_36_1` and
+`VERSION_1_37_0` constants are deprecated because of a [Kine performance regression](https://github.com/k3s-io/k3s/issues/14399)
+in consistent LIST and deletecollection requests. They remain available for compatibility.
+
 ## Using the `kubectl` and `helm` fluent APIs
 
 Kindcontainer makes it easy to perform common tasks either during setup of the container
